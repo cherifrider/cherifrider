@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Dr. Cherif Mohamed Lahrech 👋
 
-<!--
-**cherifrider/cherifrider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Associate Professor — Faculty of Economics, University of Djelfa (Algeria), Department of Commercial Sciences.
 
-Here are some ideas to get you started:
+### 🎓 What I do
+- Teach **Digital Marketing** and **Introduction to Artificial Intelligence**
+- Train and mentor student entrepreneurs at the university's CDE & Incubator (since 2023)
+- Research interests: multi-criteria decision-making, digital marketing, AI for business
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current project
+**Bascule** — a digital platform connecting Algeria's poultry supply chain:
+hatcheries, farmers, transporters, slaughterhouses and butchers.
+
+### 🤝 Connect
+[LinkedIn](https://www.linkedin.com/in/cherif-mohamed-lahrech-455a27207/) · ✉️ c.lahrech@univ-djelfa.dz
